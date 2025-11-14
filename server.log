@@ -1,0 +1,38 @@
+ * Serving Flask app 'app'
+ * Debug mode: off
+INFO:werkzeug:[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://10.0.4.204:8000
+INFO:werkzeug:[33mPress CTRL+C to quit[0m
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:36:28] "[31m[1mPOST /solve HTTP/1.1[0m" 400 -
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:36:35] "[31m[1mPOST /quiz HTTP/1.1[0m" 400 -
+INFO:root:Solving https://tds-llm-analysis.s-anand.net/demo for 24f2007890@ds.study.iitm.ac.in
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:39:00] "POST /solve HTTP/1.1" 200 -
+INFO:root:Found <pre> text on page (len=142), attempting to parse JSON
+INFO:root:Raw JSON snippet length 141 after tag-clean
+INFO:root:Parsed JSON from <pre>
+INFO:root:Submitting parsed JSON to https://tds-llm-analysis.s-anand.net/submit
+INFO:root:Submission response: 200 {"correct":true,"reason":"","url":"https://tds-llm-analysis.s-anand.net/demo-scrape?email=24f2007890%40ds.study.iitm.ac.in&id=2137","delay":null}
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:44:44] "[33mGET / HTTP/1.1[0m" 404 -
+INFO:root:Solving https://tds-llm-analysis.s-anand.net/demo for 24f2007890@ds.study.iitm.ac.in
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:45:18] "POST /quiz HTTP/1.1" 200 -
+INFO:root:Found <pre> text on page (len=142), attempting to parse JSON
+INFO:root:Raw JSON snippet length 141 after tag-clean
+INFO:root:Parsed JSON from <pre>
+INFO:root:Submitting parsed JSON to https://tds-llm-analysis.s-anand.net/submit
+INFO:root:Submission response: 200 {"correct":true,"reason":"","url":"https://tds-llm-analysis.s-anand.net/demo-scrape?email=24f2007890%40ds.study.iitm.ac.in&id=2138","delay":null}
+INFO:root:Solving https://tds-llm-analysis.s-anand.net/demo for 24f2007890@ds.study.iitm.ac.in
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:46:59] "POST /solve HTTP/1.1" 200 -
+INFO:root:Found <pre> text on page (len=142), attempting to parse JSON
+INFO:root:Raw JSON snippet length 141 after tag-clean
+INFO:root:Parsed JSON from <pre>
+INFO:root:Submitting parsed JSON to https://tds-llm-analysis.s-anand.net/submit
+INFO:root:Submission response: 200 {"correct":true,"reason":"","url":"https://tds-llm-analysis.s-anand.net/demo-scrape?email=24f2007890%40ds.study.iitm.ac.in&id=2139","delay":null}
+INFO:root:Solving https://tds-llm-analysis.s-anand.net/demo for 24f2007890@ds.study.iitm.ac.in
+INFO:werkzeug:127.0.0.1 - - [14/Nov/2025 23:47:32] "POST /solve HTTP/1.1" 200 -
+INFO:root:Found <pre> text on page (len=142), attempting to parse JSON
+INFO:root:Raw JSON snippet length 141 after tag-clean
+INFO:root:Parsed JSON from <pre>
+INFO:root:Submitting parsed JSON to https://tds-llm-analysis.s-anand.net/submit
+INFO:root:Submission response: 200 {"correct":true,"reason":"","url":"https://tds-llm-analysis.s-anand.net/demo-scrape?email=24f2007890%40ds.study.iitm.ac.in&id=2140","delay":null}
